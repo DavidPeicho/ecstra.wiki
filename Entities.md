@@ -1,4 +1,4 @@
-The `World` is the data structure holding all entities as well a collection of systems.
+The `World` is the data structure holding all entities, as well as all the systems.
 
 ## Creation
 
